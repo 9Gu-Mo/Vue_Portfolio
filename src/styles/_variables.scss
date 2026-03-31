@@ -1,0 +1,49 @@
+// =============================================
+// 컬러
+// =============================================
+$color-bg: #0d0d0d;
+$color-bg-2: #161616;
+$color-surface: #1e1e1e;
+$color-border: #2a2a2a;
+$color-primary: #6ee7b7;
+$color-text: #f0f0f0;
+$color-text-muted: #888;
+
+// CSS 변수로도 등록 (런타임에서 동적으로 쓸 때 사용)
+:root {
+  --color-bg: #{$color-bg};
+  --color-bg-2: #{$color-bg-2};
+  --color-surface: #{$color-surface};
+  --color-border: #{$color-border};
+  --color-primary: #{$color-primary};
+  --color-text: #{$color-text};
+  --color-text-muted: #{$color-text-muted};
+}
+
+// =============================================
+// 타이포그래피
+// =============================================
+$font-sans: "Pretendard", "Apple SD Gothic Neo", sans-serif;
+$font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+// =============================================
+// 브레이크포인트
+// =============================================
+$breakpoints: (
+  "mobile": 767px,
+);
+
+// =============================================
+// 간격
+// =============================================
+$section-gap: 120px;
+$container-max: 1100px;
+
+// =============================================
+// 애니메이션
+// =============================================
+$ease: cubic-bezier(0.4, 0, 0.2, 1);
+$ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+$duration-fast: 0.15s;
+$duration-base: 0.25s;
+$duration-slow: 0.4s;
